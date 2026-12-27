@@ -1,0 +1,30 @@
+header{
+    height: 30vh;
+    width: px;
+    background-color: #161616;
+    color: wheat;
+    text-align: center;
+}
+body{
+    background-color: #080d18;
+    color: white;
+    text-align: center;
+}
+a{
+    height: px;
+    width: px;
+    border-radius: 15px;
+    background-color: #161616;
+    color: white;
+    text-decoration: none;
+    text-align: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+h2{
+    color: beige;
+    border-radius: 20%;
+    border: 15cm;
+}
